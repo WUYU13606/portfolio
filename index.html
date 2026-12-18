@@ -35,7 +35,7 @@
   --sans:'Inter','PingFang SC','Microsoft YaHei',-apple-system,BlinkMacSystemFont,sans-serif;
 }
 
-html{scroll-padding-top:calc(var(--nav-h) + 52px);}
+html{scroll-padding-top:var(--nav-h);}
 
 body{
   font-family:var(--sans);
@@ -1035,6 +1035,8 @@ section.design{padding-top:120px;}
   transition:color .3s,transform .3s;
 }
 .lightbox-close:hover{color:#fff;transform:rotate(90deg);}
+
+
 </style>
 </head>
 <body>
@@ -1349,15 +1351,6 @@ section.design{padding-top:120px;}
 <!-- 视频作品 -->
 <section class="video" id="video">
   <div class="wrap">
-	<div class="subnav">
-      <div class="subnav-inner">
-        <a href="#vid-citong" data-sub>刺桐·吾志（获奖）</a>
-        <a href="#vid-shenming" data-sub>神明的深夜会议室</a>
-        <a href="#vid-cola" data-sub>可口可乐广告</a>
-        <a href="#vid-ae" data-sub>AE自我介绍</a>
-        <a href="#vid-3d" data-sub>3D创意小视频</a>
-      </div>
-    </div>
     <div class="sec-row">
       <div class="sec-tag"><span class="num">02</span> 视频作品</div>
       <div>
@@ -2087,20 +2080,6 @@ setTimeout(()=>{
     start();
   });
 
-  /* 二级作品导航高亮 */
-  const subLinks = [...document.querySelectorAll('.subnav a[data-sub]')];
-  const subTargets = subLinks
-    .map(a=>document.querySelector(a.getAttribute('href')))
-    .filter(Boolean);
-  const subIO = new IntersectionObserver(entries=>{
-    entries.forEach(entry=>{
-      if(!entry.isIntersecting) return;
-      const id = '#' + entry.target.id;
-      subLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href') === id));
-    });
-  },{ rootMargin:'-40% 0px -55% 0px', threshold:0 });
-  subTargets.forEach(t=>subIO.observe(t));
-
   /* 平滑滚动 */
   document.querySelectorAll('a[href^="#"]').forEach(a=>{
     a.addEventListener('click',e=>{
@@ -2109,7 +2088,7 @@ setTimeout(()=>{
       const target = document.querySelector(id);
       if(!target)return;
       e.preventDefault();
-      const top = target.offsetTop - 122;
+      const top = target.offsetTop - 70;
       window.scrollTo({top,behavior:'smooth'});
     });
   });
