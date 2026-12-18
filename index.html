@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
 <title>林金丽 · 作品集 | 网络与新媒体 · AIGC内容生成 / 内容设计 / 短视频</title>
-<meta name="description" content="林金丽 · 网络与新媒体 · 新零售 / AIGC内容生成 / 内容设计 / 短视频剪辑 / 新媒体运营作品集">
+<meta name="description" content="林金丽 · 网络与新媒体  ·  AIGC内容生成 / 内容设计 / 短视频剪辑 / 新媒体运营作品集">
 <meta property="og:title" content="林金丽 · 作品集">
-<meta property="og:description" content="网络与新媒体 · 新零售 / AIGC内容生成 / 内容设计 / 短视频">
+<meta property="og:description" content="网络与新媒体 · AIGC内容生成 / 内容设计 / 短视频">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/og-cover.jpg">
 <meta name="copyright" content="© 2026 林金丽，未经许可禁止复制、修改、商用">
@@ -35,7 +35,7 @@
   --sans:'Inter','PingFang SC','Microsoft YaHei',-apple-system,BlinkMacSystemFont,sans-serif;
 }
 
-html{scroll-padding-top:var(--nav-h);}
+html{scroll-padding-top:calc(var(--nav-h) + 52px);}
 
 body{
   font-family:var(--sans);
@@ -1035,6 +1035,33 @@ section.design{padding-top:120px;}
   transition:color .3s,transform .3s;
 }
 .lightbox-close:hover{color:#fff;transform:rotate(90deg);}
+
+.subnav{
+  position:sticky;top:var(--nav-h);z-index:50;
+  background:rgba(245,247,250,.92);
+  backdrop-filter:blur(14px) saturate(150%);
+  -webkit-backdrop-filter:blur(14px) saturate(150%);
+  border-bottom:1px solid var(--line);
+  margin-bottom:28px;
+}
+.subnav-inner{
+  max-width:1320px;margin:0 auto;padding:0 40px;
+  display:flex;gap:8px;overflow-x:auto;
+  scrollbar-width:none;height:52px;align-items:center;
+}
+.subnav-inner::-webkit-scrollbar{display:none;}
+@media(max-width:720px){.subnav-inner{padding:0 22px;}}
+.subnav a{
+  flex:0 0 auto;font-size:.76rem;letter-spacing:.04em;
+  padding:7px 14px;border-radius:100px;
+  color:var(--ink-2);border:1px solid transparent;
+  transition:all .3s var(--ease);white-space:nowrap;
+}
+.subnav a:hover{color:var(--clay);border-color:rgba(37,99,235,.3);}
+.subnav a.active{
+  color:#fff;background:var(--clay);border-color:var(--clay);
+  box-shadow:0 6px 16px -8px rgba(37,99,235,.6);
+}
 </style>
 </head>
 <body>
@@ -1302,7 +1329,7 @@ section.design{padding-top:120px;}
                   <li>统一系列色彩与东方美学基调，兼顾视觉张力与品牌心智</li>
                 </ul>
                 <h5>最终成果</h5>
-                <p>熟练运用 Photoshop 完成立体层叠构建与质感合成，产出三张系列海报，斩获国赛优秀奖及省级优秀奖</p>
+                <p>熟练运用 Photoshop 完成立体层叠构建与质感合成，产出三张系列海报，获得福建赛区优秀奖</p>
               </div>
             </div>
           </div>
@@ -1349,6 +1376,15 @@ section.design{padding-top:120px;}
 <!-- 视频作品 -->
 <section class="video" id="video">
   <div class="wrap">
+	<div class="subnav">
+      <div class="subnav-inner">
+        <a href="#vid-citong" data-sub>刺桐·吾志（获奖）</a>
+        <a href="#vid-shenming" data-sub>神明的深夜会议室</a>
+        <a href="#vid-cola" data-sub>可口可乐广告</a>
+        <a href="#vid-ae" data-sub>AE自我介绍</a>
+        <a href="#vid-3d" data-sub>3D创意小视频</a>
+      </div>
+    </div>
     <div class="sec-row">
       <div class="sec-tag"><span class="num">02</span> 视频作品</div>
       <div>
@@ -1363,8 +1399,61 @@ section.design{padding-top:120px;}
 
         <div class="works-grid col-2">
 
-          <!-- 可乐广告：全宽大卡 -->
-          <div class="work rv video-hero-card">
+          <!-- 刺桐·吾志：全宽大卡（获奖） -->
+          <div class="work rv video-hero-card" id="vid-citong">
+            <div class="work-thumb video">
+              <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV1GKew62ETo&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV1GKew62ETo">
+                <img src="images/cover-citong.jpg" alt="刺桐·吾志封面" loading="lazy">
+                <div class="vc-play"></div>
+              </div>
+              <span class="work-tag acid">AI 短片</span>
+            </div>
+            <div class="work-body">
+              <div class="work-head">
+                <div class="work-head-left">
+                  <div class="subhead">全国总决赛三等奖 · 福建赛区二等奖</div>
+                  <h3>AI 短片《刺桐·吾志》</h3>
+                </div>
+                <div class="work-head-right">
+                  <div class="cert-list">
+                    <div class="cert-thumb" data-src="images/cert-citong-national.jpg" title="全国总决赛三等奖">
+                      <img src="images/cert-citong-national.jpg" alt="全国总决赛三等奖" loading="lazy">
+                    </div>
+                    <div class="cert-thumb" data-src="images/cert-citong-province.jpg" title="福建赛区二等奖">
+                      <img src="images/cert-citong-province.jpg" alt="福建赛区二等奖" loading="lazy">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="desc">
+                <span class="lbl">内容概述：</span>以泉州历史文化为背景，结合AI生成技术呈现传统与现代交融的视觉叙事。<br><br>
+                <span class="lbl">个人职责：</span><strong>负责前期剧本创作与画面构思</strong>，与团队分工进行AI素材生成及各自粗剪；<strong>最终独立完成全片的精剪、节奏调优与视觉统一</strong>，确保成片质量与创意落地。
+              </p>
+              <div class="work-meta"><span>AI 生成</span><span>视觉设计</span><span>素材整理</span><span>剪辑统筹</span><span>全国总决赛三等奖</span><span>福建赛区二等奖</span></div>
+            </div>
+          </div>
+
+          <!-- 神明的深夜会议室 -->
+          <div class="work rv rv-d1" id="vid-shenming">
+            <div class="work-thumb video">
+              <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV11peP6kEus&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV11peP6kEus">
+                <img src="images/cover-shenming.jpg" alt="神明的深夜会议室封面" loading="lazy">
+                <div class="vc-play"></div>
+              </div>
+              <span class="work-tag acid">AI 短片</span>
+            </div>
+            <div class="work-body">
+              <h3>AI 短片《神明的深夜会议室》</h3>
+              <p class="desc">
+                <span class="lbl">内容概述：</span>以AI工具生成画面与配音，构建奇幻叙事场景，探索AI影像在故事表达与视觉风格上的统一性与可能性。<br><br>
+                <span class="lbl">个人职责：</span><strong>负责前期剧本创作与画面构思</strong>，与团队共同完成AI视频生成；<strong>与一名同学合作完成最终剪辑与后期合成</strong>，主导整体视觉风格的最终呈现。
+              </p>
+              <div class="work-meta"><span>AI 生成</span><span>剧本</span><span>剪辑</span></div>
+            </div>
+          </div>
+
+          <!-- 可乐广告 -->
+          <div class="work rv" id="vid-cola">
             <div class="work-thumb video">
               <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV1tLem6TERa&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV1tLem6TERa">
                 <img src="images/cover-cola.jpg" alt="可乐广告封面" loading="lazy">
@@ -1383,7 +1472,7 @@ section.design{padding-top:120px;}
           </div>
 
           <!-- AE 自我介绍视频 -->
-          <div class="work rv rv-d1">
+          <div class="work rv rv-d1" id="vid-ae">
             <div class="work-thumb video">
               <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV1GNew67EcH&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV1GNew67EcH">
                 <img src="images/cover-ae.jpg" alt="AE 自我介绍封面" loading="lazy">
@@ -1402,7 +1491,7 @@ section.design{padding-top:120px;}
           </div>
 
           <!-- 3D 创意小视频 -->
-          <div class="work rv">
+          <div class="work rv" id="vid-3d">
             <div class="work-thumb video">
               <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV1emem6LEFD&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV1emem6LEFD">
                 <img src="images/cover-3d.jpg" alt="3D 创意小视频封面" loading="lazy">
@@ -1417,44 +1506,6 @@ section.design{padding-top:120px;}
                 <span class="lbl">个人职责：</span><strong>独立完成从场景搭建、材质贴图、灯光布置到摄像机动画及最终剪辑输出的全流程创作</strong>，熟练运用3ds Max进行三维建模与渲染，展现扎实的空间构建能力与三维视觉表达能力。
               </p>
               <div class="work-meta"><span>3ds Max</span><span>建模</span><span>摄像机动画</span></div>
-            </div>
-          </div>
-
-          <!-- 刺桐·吾志 -->
-          <div class="work rv rv-d1">
-            <div class="work-thumb video">
-              <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV1GKew62ETo&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV1GKew62ETo">
-                <img src="images/cover-citong.jpg" alt="刺桐·吾志封面" loading="lazy">
-                <div class="vc-play"></div>
-              </div>
-              <span class="work-tag acid">AI 短片</span>
-            </div>
-            <div class="work-body">
-             <h3>AI 短片《刺桐·吾志》</h3>
-              <p class="desc">
-                <span class="lbl">内容概述：</span>以泉州历史文化为背景，结合AI生成技术呈现传统与现代交融的视觉叙事。<br><br>
-                <span class="lbl">个人职责：</span><strong>负责前期剧本创作与画面构思</strong>，与团队分工进行AI素材生成及各自粗剪；<strong>最终独立完成全片的精剪、节奏调优与视觉统一</strong>，确保成片质量与创意落地。
-              </p>
-              <div class="work-meta"><span>AI 生成</span><span>视觉设计</span><span>素材整理</span><span>剪辑统筹</span></div>
-            </div>
-          </div>
-
-          <!-- 神明的深夜会议室 -->
-          <div class="work rv">
-            <div class="work-thumb video">
-              <div class="video-cover" data-src="https://player.bilibili.com/player.html?bvid=BV11peP6kEus&page=1&high_quality=1&danmaku=0&autoplay=1" data-fallback="https://www.bilibili.com/video/BV11peP6kEus">
-                <img src="images/cover-shenming.jpg" alt="神明的深夜会议室封面" loading="lazy">
-                <div class="vc-play"></div>
-              </div>
-              <span class="work-tag acid">AI 短片</span>
-            </div>
-            <div class="work-body">
-              <h3>AI 短片《神明的深夜会议室》</h3>
-              <p class="desc">
-                <span class="lbl">内容概述：</span>以AI工具生成画面与配音，构建奇幻叙事场景，探索AI影像在故事表达与视觉风格上的统一性与可能性。<br><br>
-                <span class="lbl">个人职责：</span><strong>负责前期剧本创作与画面构思</strong>，与团队共同完成AI视频生成；<strong>与一名同学合作完成最终剪辑与后期合成</strong>，主导整体视觉风格的最终呈现。
-              </p>
-              <div class="work-meta"><span>AI 生成</span><span>剧本</span><span>剪辑</span></div>
             </div>
           </div>
 
@@ -1874,35 +1925,49 @@ section.design{padding-top:120px;}
     if(e.key==='Escape')closeLightbox();
   });
 
-  /* 视频封面 → B站 iframe */
+  /* 视频封面 → B站 iframe（离开视口自动暂停/重置） */
   document.querySelectorAll('.video-cover').forEach(cover=>{
+    let iframeEl = null;
+    let loadingEl = null;
+    let settled = false;
+
+    const reset = ()=>{
+      if(loadingEl){ loadingEl.remove(); loadingEl = null; }
+      if(iframeEl){ iframeEl.remove(); iframeEl = null; }
+      cover.classList.remove('playing');
+      settled = false;
+      const err = cover.querySelector('.vc-error');
+      if(err) err.remove();
+    };
+
     const play = ()=>{
       if(cover.classList.contains('playing')) return;
       const src = cover.getAttribute('data-src');
       if(!src) return;
 
-      const loading = document.createElement('div');
-      loading.className = 'vc-loading';
-      loading.textContent = '正在加载视频…';
-      cover.appendChild(loading);
+      loadingEl = document.createElement('div');
+      loadingEl.className = 'vc-loading';
+      loadingEl.textContent = '正在加载视频…';
+      cover.appendChild(loadingEl);
       cover.classList.add('playing');
+      settled = false;
 
-      const iframe = document.createElement('iframe');
-      iframe.src = src;
-      iframe.setAttribute('allowfullscreen','true');
-      iframe.setAttribute('scrolling','no');
-      iframe.setAttribute('frameborder','0');
-      iframe.setAttribute('allow','autoplay; fullscreen; picture-in-picture');
+      iframeEl = document.createElement('iframe');
+      iframeEl.src = src;
+      iframeEl.setAttribute('allowfullscreen','true');
+      iframeEl.setAttribute('scrolling','no');
+      iframeEl.setAttribute('frameborder','0');
+      iframeEl.setAttribute('allow','autoplay; fullscreen; picture-in-picture');
 
-      let settled = false;
       const ok = ()=>{
         if(settled) return; settled = true;
-        loading.remove();
+        if(loadingEl){ loadingEl.remove(); loadingEl = null; }
       };
       const fail = ()=>{
         if(settled) return; settled = true;
-        loading.remove();
+        if(loadingEl){ loadingEl.remove(); loadingEl = null; }
         cover.classList.remove('playing');
+        if(iframeEl){ iframeEl.remove(); iframeEl = null; }
         const fallback = cover.getAttribute('data-fallback') || src;
         const err = document.createElement('div');
         err.className = 'vc-error';
@@ -1910,13 +1975,26 @@ section.design{padding-top:120px;}
         cover.appendChild(err);
       };
 
-      iframe.addEventListener('load', ok);
-      iframe.addEventListener('error', fail);
+      iframeEl.addEventListener('load', ok);
+      iframeEl.addEventListener('error', fail);
       setTimeout(()=>{ if(!settled) fail(); }, 8000);
 
-      cover.appendChild(iframe);
+      cover.appendChild(iframeEl);
     };
-    cover.addEventListener('click', play);
+
+    cover.addEventListener('click', ()=>{
+      if(cover.classList.contains('playing')) return;
+      play();
+    });
+
+    const vIO = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(!entry.isIntersecting && cover.classList.contains('playing')){
+          reset();
+        }
+      });
+    },{ threshold: 0.15 });
+    vIO.observe(cover);
   });
 
   /* 滚动到底隐藏提示 */
@@ -2036,6 +2114,20 @@ setTimeout(()=>{
     start();
   });
 
+  /* 二级作品导航高亮 */
+  const subLinks = [...document.querySelectorAll('.subnav a[data-sub]')];
+  const subTargets = subLinks
+    .map(a=>document.querySelector(a.getAttribute('href')))
+    .filter(Boolean);
+  const subIO = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(!entry.isIntersecting) return;
+      const id = '#' + entry.target.id;
+      subLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href') === id));
+    });
+  },{ rootMargin:'-40% 0px -55% 0px', threshold:0 });
+  subTargets.forEach(t=>subIO.observe(t));
+
   /* 平滑滚动 */
   document.querySelectorAll('a[href^="#"]').forEach(a=>{
     a.addEventListener('click',e=>{
@@ -2044,7 +2136,7 @@ setTimeout(()=>{
       const target = document.querySelector(id);
       if(!target)return;
       e.preventDefault();
-      const top = target.offsetTop - 70;
+      const top = target.offsetTop - 122;
       window.scrollTo({top,behavior:'smooth'});
     });
   });
